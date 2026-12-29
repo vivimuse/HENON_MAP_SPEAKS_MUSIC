@@ -2,6 +2,10 @@
 
 ![HENON speaks music](henon_speaks_music_preview.gif)
 
+[Initial Prototype](Henon_Map_File.jl)
+
+[Final Code](tenon_vv_music.jl)
+
 The GIF is a silent 14-second preview; the generated MP4 includes stereo piano.
 
 One Julia file generates one 1080 x 1080 film comparing three sonification
